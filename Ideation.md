@@ -25,3 +25,34 @@ https://animejs.com/ (edited)
 
 It was then suggested that perhaps we could have individually themed rooms e.g. Dracula, Frankenstein etc rather than trying to have the same theme throughout as it maybe be easier than trying to find full-screen background images that flow into each other in terms of continuity. we discussed using the Haunted House on our landing page and that as the user clicks on different windows or doors that a different themed page would open. 
 
+## Thursday 14Oct @ 10am  
+
+We had 
+
+### Slack Chat  
+
+Jonah Parry Lloyd :  
+ Your great aunt has left you an old house in the countryside after disappearing without a trace.
+The estate agent/lawyer/random person gives you the keyys to the house but says there have been some spoooooooooooooooky things going on and that there has been the spoooooooooky silhouette of someone in the attic window in the night.
+ You go into the house and try to go into the attic but there is a padlock on the door.
+You have to go around the house looking for the secret padlock code.
+This is where the three different rooms come in with the respective games.
+You eventually find the codes, use them to open the door to the attic.........only to discover the spoooooooky silhouette was just your aunt who had locked herself in the attic!!!!!
+Please let me know what you think - I wanted there to be an actual story with a reveal or a proper ending, however, is obs tricky to incorporate this into games/haunted house idea.
+Thought we could have like a first screen with the estate agent character who asks your name (which you then input) and he gives you the background i.e. that you aunt has disappeared and that the house is haunted and then you click and it takes you to the main page inside the house with the different rooms.
+
+Stephen Johnston:  
+Yes I think that could work well. It sounds a little scary for kids at the start but I like how it has a happy ending where the child gets to rescue the aunt from the attic.
+Maybe lawyer/estate agent could play up the fact that there have always been reports of strange activity coming from different rooms in the house but that he's sure it is perfectly safe and that these are probably just made up stories.
+Then at the end maybe when the child rescues the aunt she could tell the child that she is actually a witch but that she is a good witch who protects all the children on Halloween night and that it was a bad witch who had locked her in the attic using an evil spell which the child has defeated just in time for Halloween so that the good witch can do her job of protecting all the children and making sure that they have a Happy Halloween!
+
+Jonah Parry Lloyd :  
+I like it!  I agree that it is a little scarier perhaps than similar stories for the sort of age group we are targeting, think the happy ending you suggest Stephen does negate that to a certain extent which is good.
+
+Nazee_alumni:  
+sounds cool!
+
+Jonah Parry Lloyd
+Has anyone had any more idea in terms of the actual games?  We had the idea of clicking around a picture to find the hidden pumpkins or similar which I think is v good idea.  Just thinking about what the other 2 could be....
+
+
