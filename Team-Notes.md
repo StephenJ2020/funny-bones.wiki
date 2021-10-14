@@ -16,6 +16,6 @@
 9. Spookateers
 
 ## Useful links
-Link to video showing how to move a shape across a board using pure JS:
+Link to video showing how to move a shape across a board using pure JS:  
 https://www.youtube.com/watch?v=vbnjxXCq5HQ&ab_channel=pdiddles03
 
