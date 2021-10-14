@@ -2,7 +2,7 @@ We are team Funny Bones.
 
 This is the Wiki pages for the project we built during the Halloween Spookathon with Code Institute.
 
-Our incredible team:
+Our spooktastic team are:
 
 * [Ethan](https://github.com/EthanMustCode)
 * [Jonah](https://github.com/Jonasitoelprogramador)
