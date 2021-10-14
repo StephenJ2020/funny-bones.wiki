@@ -1,3 +1,5 @@
+## Team Meeting - Wednesday 13Oct 
+
 During our initial planning session on Wednesday evening we discussed the theme of the Hackathon, which is 
 
 A number of ideas were discussed but the main ideas were:
@@ -25,9 +27,9 @@ https://animejs.com/ (edited)
 
 It was then suggested that perhaps we could have individually themed rooms e.g. Dracula, Frankenstein etc rather than trying to have the same theme throughout as it maybe be easier than trying to find full-screen background images that flow into each other in terms of continuity. we discussed using the Haunted House on our landing page and that as the user clicks on different windows or doors that a different themed page would open. 
 
-## Thursday 14Oct @ 10am  
+## Team Meeting - Thursday 14Oct @ 10am  
 
-We had 
+We had our third team meeting on thursday morning and our wonderful facilitator Kasia helped us bounce around some more ideas of how to best develop our the flow and function of our story.
 
 ### Slack Chat  
 
