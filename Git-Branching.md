@@ -12,3 +12,9 @@ Firstly to create a NEW Branch you must be on the main/master branch of the Repo
 * Commit as normal although when you do 'git push' for the first time you will get an error message telling you to make the following entry: git push -u origin feature-name or git push --set-upstream-to origin feature-name  
   
 * If you need to delete a branch the entry is: git branch -D feature-name  (Just be very sure you don't need it and that you delete the correct branch)  
+  
+ ## Merging branches:  
+   
+* You can merge a branch back onto the main branch from within Gitpod using: git merge feature-name  (Making sure that you have first checked out onto main branch using 'git checkout main'  
+  
+* HOWEVER, it's best practice to make a PULL REQUEST in Github that the team can review and approve and then from Github we create a MERGE REQUEST
