@@ -1,18 +1,18 @@
-##Plan:
+## Plan:
 
 Modal overlay with scrolling introduction (also maybe with picture of someone holding out some keys)  
 The three games with a little bit of text linking the games to the main story.  
 Final reveal with scrolling text and image of the “aunt”.  
 
-##Modal overlay
+## Modal overlay
 
-###First screen 
+### First screen 
 
 Welcome to the Spookathon Halloween Story!  
 Input your name (input)  
 “Next” Button  
 
-###Second screen
+### Second screen
 
 Picture of someone holding out some keys to you.  
 Scrolling text:  
@@ -21,20 +21,20 @@ Scrolling text:
 
 Modal overlay disappears 
 
-##Picture of the haunted house 
+## Picture of the haunted house 
 
 Player (to themselves): Hmmm I guess I’ll have a quick look for this padlock combination before calling it a night…where shall I look first?
 
 (The user then can decide which route to take)  
 The kitchen, dining room and bedroom are all clickable:
 
-###Kitchen - Game 1 (example):   
+### Kitchen - Game 1 (example):   
 Text at top of the screen: whack these pumpkins to see if any of them drop the first digit of the combination!
 
-###Dining room - Game 2 (example):  
+### Dining room - Game 2 (example):  
 Text at top of the screen: complete this spooky maze in under 1 minute to find the second digit!
 
-###Bedroom - Game 3 (example):  
+### Bedroom - Game 3 (example):  
 Text at top of the screen: do this challenge to find the last digit!
 
 On being clicked the attic throws a modal/message saying: “Enter the combination…if you dare”  
