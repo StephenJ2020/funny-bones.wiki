@@ -56,5 +56,25 @@ sounds cool!
 
 Jonah Parry Lloyd
 Has anyone had any more idea in terms of the actual games?  We had the idea of clicking around a picture to find the hidden pumpkins or similar which I think is v good idea.  Just thinking about what the other 2 could be....
+  
+  
+## Team Meeting - Thursday 14Oct @ 19:30    
 
+1. Brought everyone upto speed on what had been discussed in the morning meeting.
+2. Went through the use of the Github project Board
+3. Went through how to use branching in Git
+4. Agreed the flow of the story as summarised below by Stef:  
 
+* Home  
+* pageNavbar - logo, help button and very few text  
+* Footer (?)  
+* Game 1 - matching cards  
+* Game 2 - JS tutorial found to build a maze  
+* Game 3 - JS tutorial for building game "whack a mole" game  
+* End page (end of the story revealed)  
+Story flow - choose one of the below based on the technical limitation.  
+1- User has to complete the 3 games to win (final story to be revealed)
+Considerations: store session in cookies with JS  
+2- User completes only 1 of the 3 games to win (final story to be revealed)  
+  
+  
